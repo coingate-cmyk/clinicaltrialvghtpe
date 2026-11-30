@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "fetched_at": "2026-11-23T10:42:36Z",
-  "official_section_count": 140,
+  "fetched_at": "2026-11-30T11:31:03Z",
+  "official_section_count": 141,
   "curated_record_count": 300,
-  "candidate_pair_count": 228,
-  "missing_candidate_count": 1,
+  "candidate_pair_count": 229,
+  "missing_candidate_count": 2,
   "orphan_count": 0,
   "by_cancer": [
     {
@@ -484,9 +484,10 @@
         "9.14",
         "9.16",
         "9.37",
-        "9.85"
+        "9.85",
+        "9.141"
       ],
-      "candidate_count": 7,
+      "candidate_count": 8,
       "curated_sections": [
         "9.2",
         "9.4",
@@ -497,7 +498,7 @@
         "9.85"
       ],
       "curated_count": 7,
-      "missing_count": 0
+      "missing_count": 1
     },
     {
       "cancer": "cervical",
@@ -865,7 +866,14 @@
       "section_id": "9.140",
       "cancer": "nhl",
       "cancer_name": "非霍奇金淋巴瘤",
-      "title": "9.140. Axicabtagene ciloleucel （如 Yescarta ）：（115/10/1)",
+      "title": "9.140.Axicabtagene ciloleucel （如 Yescarta ）：（115/10/1)",
+      "reason": "Official section mentions this cancer, but curated navigator has no matching section+cancer record."
+    },
+    {
+      "section_id": "9.141",
+      "cancer": "ovarian",
+      "cancer_name": "卵巢 / 輸卵管 / 原發腹膜癌",
+      "title": "9.141.Mirvetuximab soravtansine( 如 Elahere) ：(115/12/1)",
       "reason": "Official section mentions this cancer, but curated navigator has no matching section+cancer record."
     }
   ],

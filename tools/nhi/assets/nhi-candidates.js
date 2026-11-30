@@ -1,7 +1,7 @@
 window.NHI_CANDIDATES = {
   "meta": {
-    "fetched_at": "2026-11-23T10:42:36Z",
-    "source_update": "115.9.22",
+    "fetched_at": "2026-11-30T11:31:03Z",
+    "source_update": "115.11.23",
     "source_url": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
     "note": "Official-section candidates only; not yet clinically curated."
   },
@@ -158,7 +158,7 @@ window.NHI_CANDIDATES = {
       "candidates": [
         {
           "section_id": "9.34",
-          "title": "Sorafenib( 如 Nexavar )",
+          "title": "Sorafenib( 如 Nexavar)",
           "official_only": true
         },
         {
@@ -347,7 +347,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.80",
-          "title": "Osimertinib ( 如 Tagrisso)",
+          "title": "Osimertinib (如 Tagrisso)",
           "official_only": true
         },
         {
@@ -377,7 +377,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.101",
-          "title": "Tepotinib ( 如 Tepmetko )",
+          "title": "Tepotinib ( 如 Tepmetko)",
           "official_only": true
         },
         {
@@ -607,7 +607,7 @@ window.NHI_CANDIDATES = {
       "candidates": [
         {
           "section_id": "9.34",
-          "title": "Sorafenib( 如 Nexavar )",
+          "title": "Sorafenib( 如 Nexavar)",
           "official_only": true
         },
         {
@@ -673,7 +673,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.34",
-          "title": "Sorafenib( 如 Nexavar )",
+          "title": "Sorafenib( 如 Nexavar)",
           "official_only": true
         },
         {
@@ -804,7 +804,7 @@ window.NHI_CANDIDATES = {
     "ovarian": {
       "name": "卵巢 / 輸卵管 / 原發腹膜癌",
       "group": "Gynecologic",
-      "candidate_count": 7,
+      "candidate_count": 8,
       "curated_count": 7,
       "candidates": [
         {
@@ -840,6 +840,11 @@ window.NHI_CANDIDATES = {
         {
           "section_id": "9.85",
           "title": "PARP 抑制劑 (如 olaparib 、niraparib 、talazoparib)",
+          "official_only": true
+        },
+        {
+          "section_id": "9.141",
+          "title": "Mirvetuximab soravtansine( 如 Elahere)",
           "official_only": true
         }
       ]
@@ -1143,12 +1148,12 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.62",
-          "title": "Pomalidomide( 如 Pomalyst)",
+          "title": "Pomalidomide( 如 Pomalyst )",
           "official_only": true
         },
         {
           "section_id": "9.75",
-          "title": "Carfilzomib ( 如 Kyprolis)",
+          "title": "Carfilzomib ( 如 Kyprolis )",
           "official_only": true
         },
         {
@@ -1168,7 +1173,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.111",
-          "title": "Elotuzumab ( 如 Empliciti )",
+          "title": "Elotuzumab ( 如 Empliciti)",
           "official_only": true
         },
         {
