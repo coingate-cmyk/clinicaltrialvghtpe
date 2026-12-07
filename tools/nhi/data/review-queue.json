@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "fetched_at": "2026-11-30T11:31:03Z",
-  "item_count": 74,
+  "fetched_at": "2026-12-07T11:29:28Z",
+  "item_count": 61,
   "items": [
     {
       "priority": "high",
@@ -20,132 +20,6 @@
       "cancer_name": "卵巢 / 輸卵管 / 原發腹膜癌",
       "title": "9.141.Mirvetuximab soravtansine( 如 Elahere) ：(115/12/1)",
       "reason": "Official section mentions this cancer, but curated navigator has no matching section+cancer record."
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.18",
-      "title": "9.18. Trastuzumab ( 如 Herceptin) ：(91/4/1 、93/8/1 、95/2/1 、99/1/1 、99/8/1 、",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.20",
-      "title": "9.20.Rituximab 注射劑 (如 Mabthera ，不同劑型之適用範圍需符合藥品許可證登載之適 應症 )：用於抗癌瘤部分 (91/4/1 、93/1/1 、95/3/1 、97/2/1 、102/1/1 、103/2/1 、",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.34",
-      "title": "9.34.Sorafenib( 如 Nexavar) ：(98/10/1 、100/6/1 、101/8/1 、104/12/1 、105/11/1 、",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.43",
-      "title": "9.43.Lenalidomide( 如 Revlimid) ：（101/12/1 、106/10/1 、109/2/1 、109/8/1 、",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.45",
-      "title": "9.45. Afatinib （如 Giotrif ）：(103/5/1 、106/11/1 、108/6/1 、108/11/1 、109/4/1 、",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.48",
-      "title": "9.48.Eribulin （如 Halaven ）：（103/12/1 、106/11/1 、108/12/1 、110/2/1 ）",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.49",
-      "title": "9.49. Abiraterone( 如 Zytiga ）：（103/12/1 、105/9/1 、106/9/1 、108/3/1 、109/5/1 、",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.51",
-      "title": "9.51.Regorafenib （如 Stivarga ）：（104/9/1 、105/8/1 、107/12/1 、108/6/1 、",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.53",
-      "title": "9.53.Panitumumab （如 Vectibix ）：(105/4/1 、107/6/1 、110/6/1 、113/6/1 、115/2/1)",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.54",
-      "title": "9.54. Enzalutamide （如 Xtandi ）：（105/9/1 、106/9/1 、108/3/1 、109/10/1 、110/3/1 、",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.55",
-      "title": "9.55. Ruxolitinib (如 Jakavi) ：(105/10/1 、113/3/1 、113/6/1 、114/1/1 、114 /10 /1)",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.56",
-      "title": "9.56.Brentuximab vedotin( 如 Adcetris) ：(105/10/1 、106/4/1 、109/2/1 、111/2/1 、",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.60",
-      "title": "9.60.Alectinib( 如 Alecensa )：(106/11/1 、108/12/1 、111/2/1 、111/8/1 、112/11/1 、第9節-40",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.61",
-      "title": "9.61.Ibrutinib ( 如 Imbruvica) ：(106/11/1 、108/9/1 、111/1/1 、112/7/1 、",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.62",
-      "title": "9.62. Pomalidomide( 如 Pomalyst ):(107/1/1 、109/2/1 、112/4/1 、113/9/1 、115/12/1 )",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.63",
-      "title": "9.63. Lenvatinib( 如 Lenvima) ：(107/7/1 、109/1/1 、109/8/1 、112/8/1 、114/2/1 、",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.64",
-      "title": "9.64. Blinatumomab (如 Blincyto) ：(107/9/1 、109/12/1 、112/12/1)",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.67",
-      "title": "9.67.Ponatinib( 如 Iclusig) ：(107/12/1 、113/6/1 、115/2/1 )",
-      "change_type": "modified"
     },
     {
       "priority": "high",
@@ -172,7 +46,7 @@
       "priority": "high",
       "type": "section-change",
       "section_id": "9.72",
-      "title": "9.72.CDK4/6 抑制劑 (如 ribociclib ；palbociclib) ：(108/10/1 、108/12/1 、",
+      "title": "9.72.CDK4/6 抑制劑 (如 ribociclib ；palbociclib) ：(108/10/1 、108/12/1 、第9節-59",
       "change_type": "modified"
     },
     {
@@ -227,8 +101,22 @@
     {
       "priority": "high",
       "type": "section-change",
+      "section_id": "9.81",
+      "title": "9.81.Lorlatinib ( 如 Lorviqua) ：(109/6/1 、112/11/1 、113/4/1 、113/6/1)",
+      "change_type": "modified"
+    },
+    {
+      "priority": "high",
+      "type": "section-change",
       "section_id": "9.82",
       "title": "9.82.Brigatinib ( 如 Alunbrig) ：(109/8/1 、111/8/1 、112/11/1 、113/6/1)",
+      "change_type": "modified"
+    },
+    {
+      "priority": "high",
+      "type": "section-change",
+      "section_id": "9.84",
+      "title": "9.84.Copanlisib ( 如 Aliqopa ）(刪除 )：(109/11/1 、113/6/1) 第9節-70",
       "change_type": "modified"
     },
     {
@@ -269,6 +157,13 @@
     {
       "priority": "high",
       "type": "section-change",
+      "section_id": "9.91",
+      "title": "9.91.Dabrafenib ( 如 Tafinlar) 、Trametinib ( 如 Mekinist) ：(110/3/1 、113/3/1 、",
+      "change_type": "modified"
+    },
+    {
+      "priority": "high",
+      "type": "section-change",
       "section_id": "9.92",
       "title": "9.92. Ramucirumab ( 如 Cyramza) ：(110/5/1)",
       "change_type": "modified"
@@ -290,6 +185,13 @@
     {
       "priority": "high",
       "type": "section-change",
+      "section_id": "9.97",
+      "title": "9.97.Avapritinib ( 如 Ayvakit) ：(111/6/1 、113/6/1)",
+      "change_type": "modified"
+    },
+    {
+      "priority": "high",
+      "type": "section-change",
       "section_id": "9.99",
       "title": "9.99.Gilteritinib( 如 Xospata) ：(112/6/1 、113/6/1 、115/8/1 )",
       "change_type": "modified"
@@ -306,13 +208,6 @@
       "type": "section-change",
       "section_id": "9.101",
       "title": "9.101.Tepotinib ( 如 Tepmetko):(112/7/1 、113/6/1)",
-      "change_type": "modified"
-    },
-    {
-      "priority": "high",
-      "type": "section-change",
-      "section_id": "9.102",
-      "title": "9.102.Dinutuximab beta ( 如 Qarziba )：(112/8/1)",
       "change_type": "modified"
     },
     {
@@ -362,6 +257,13 @@
       "type": "section-change",
       "section_id": "9.109",
       "title": "9.109. Enfortumab vedotin( 如 Padcev ）：(113/5/1)",
+      "change_type": "modified"
+    },
+    {
+      "priority": "high",
+      "type": "section-change",
+      "section_id": "9.110",
+      "title": "9.110.Tirabrutinib ( 如 Velexbru ）：(113/6/1)",
       "change_type": "modified"
     },
     {
@@ -458,6 +360,13 @@
     {
       "priority": "high",
       "type": "section-change",
+      "section_id": "9.126",
+      "title": "9.126 .Amivantamab (如 Rybrevant) ：(114/ 10 /1)",
+      "change_type": "modified"
+    },
+    {
+      "priority": "high",
+      "type": "section-change",
       "section_id": "9.127",
       "title": "9.127. Momelotinib (如 Omjjara) ：(114/10/1)",
       "change_type": "modified"
@@ -465,8 +374,8 @@
     {
       "priority": "high",
       "type": "section-change",
-      "section_id": "9.129",
-      "title": "9.129 .Alpelisib (如 Piqray ）： (115/1/1 、115/6/1 )",
+      "section_id": "9.128",
+      "title": "9.128. Tucidinostat (如 Kepida )：(114/12/1)",
       "change_type": "modified"
     },
     {
