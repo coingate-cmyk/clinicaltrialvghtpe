@@ -1,6 +1,6 @@
 {
   "schema_version": "nhi-ch9-source-v1",
-  "fetched_at": "2026-12-07T11:29:28Z",
+  "fetched_at": "2026-12-14T17:19:53Z",
   "source": {
     "page": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "label": "第九節 抗癌瘤藥物(115.11.23更新)",
@@ -12,7 +12,7 @@
     "source_page_verified": true,
     "source_discovery": "official-page"
   },
-  "odt_sha256": "b955e64d85b7ee03202a508f8c6057c5d476053d3c82a5d095e61540a9c84844",
+  "odt_sha256": "dc446cea0076292fe8bc3a3dfa4a5e0c0f83eb1fb4dd412f9183bd2f6938d617",
   "transport_note": "Text fetched through reader proxy because nhi.gov.tw blocks GitHub-hosted runner IPs; official source URL retained.",
   "paragraph_count": 3199,
   "section_count": 141,
