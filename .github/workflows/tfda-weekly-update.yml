@@ -43,9 +43,10 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          cp tools/nhi/assets/tfda-labels.js /tmp/tfda-labels-prev.js
           python scripts/tfda_label_update.py
           python scripts/tfda_regimen_match_safety.py
-          python scripts/tfda_label_pdf_enrich.py
+          TFDA_PREVIOUS_LABELS=/tmp/tfda-labels-prev.js python scripts/tfda_label_pdf_enrich.py
           python scripts/patch_nhi_tfda_ui_safe.py
           python scripts/patch_nhi_tfda_safety.py
 
@@ -70,6 +71,7 @@ jobs:
           assert meta.get('package_insert_pdf_attempted_count', 0) >= 1, meta
           assert meta.get('package_insert_pdf_parsed_count', 0) >= 1, meta
           assert meta.get('high_confidence_dose_count', 0) >= 1, meta
+          assert meta.get('dose_reused_count', 0) >= 0, meta
           assert meta.get('dose_withheld_count', 0) >= 1, meta
           assert meta.get('combination_regimen_withheld_count', 0) >= 1, meta
           app = (base / 'assets/app.js').read_text(encoding='utf-8')
@@ -85,6 +87,10 @@ jobs:
               if entry.get('dose_confidence') == 'withheld':
                   assert not entry.get('dose_mentions'), entry.get('permit')
                   assert not entry.get('frequency_mentions'), entry.get('permit')
+              if entry.get('dose_reused_from_previous'):
+                  assert entry.get('dose_confidence') == 'high', entry.get('permit')
+                  assert entry.get('dose_indication_specific') is True, entry.get('permit')
+                  assert entry.get('dose_mentions'), entry.get('permit')
               if entry.get('status') == 'regimen-components-required':
                   assert not entry.get('permit'), entry
                   assert not entry.get('label_url'), entry
