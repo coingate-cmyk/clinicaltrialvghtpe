@@ -1,18 +1,16 @@
 {
   "schema_version": "nhi-ch9-source-v1",
-  "fetched_at": "2026-12-14T17:19:53Z",
+  "fetched_at": "2026-12-21T08:49:53Z",
   "source": {
     "page": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
-    "label": "第九節 抗癌瘤藥物(115.11.23更新)",
-    "transport": "reader-proxy",
-    "odt": "https://www.nhi.gov.tw/ch/dl-55684-52446a8435c84b9aaceaf5c67196cdd2-1.odt",
     "pdf": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "doc": "https://www.nhi.gov.tw/ch/dl-42527-fac038b7c637414db87c9cfc983a02e2-1.doc",
-    "source_update": "115.11.23",
-    "source_page_verified": true,
-    "source_discovery": "official-page"
+    "transport": "reader-proxy",
+    "label": "第九節 抗癌瘤藥物（來源頁面暫不可讀；公告版本待核）",
+    "source_update": "",
+    "source_page_verified": false,
+    "source_discovery": "last-verified-official-pdf-link"
   },
-  "odt_sha256": "dc446cea0076292fe8bc3a3dfa4a5e0c0f83eb1fb4dd412f9183bd2f6938d617",
+  "odt_sha256": "de16f0703e41ff5131c4aabefcf9866dcdb674466e6ab3d50e90655790171d67",
   "transport_note": "Text fetched through reader proxy because nhi.gov.tw blocks GitHub-hosted runner IPs; official source URL retained.",
   "paragraph_count": 3199,
   "section_count": 141,
