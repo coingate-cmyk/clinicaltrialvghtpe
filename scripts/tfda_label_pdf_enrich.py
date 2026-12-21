@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import io
 import json
+import os
 import re
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -67,12 +68,30 @@ def compact_key(s: str) -> str:
     return re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", norm_text(s).lower())
 
 
-def load_tfda() -> dict:
-    src = TFDA_JS.read_text(encoding="utf-8")
+def load_tfda_path(path: Path) -> dict:
+    src = path.read_text(encoding="utf-8")
     m = re.match(r"\s*window\.TFDA_LABELS\s*=\s*(\{[\s\S]*\});\s*$", src)
     if not m:
-        raise RuntimeError("Cannot parse TFDA_LABELS JS")
+        raise RuntimeError(f"Cannot parse TFDA_LABELS JS: {path}")
     return json.loads(m.group(1))
+
+
+def load_tfda() -> dict:
+    return load_tfda_path(TFDA_JS)
+
+
+def load_previous_tfda() -> dict:
+    """Load the previously published validated TFDA dataset, when supplied by CI."""
+    raw = os.environ.get("TFDA_PREVIOUS_LABELS", "").strip()
+    if not raw:
+        return {}
+    path = Path(raw)
+    if not path.exists():
+        return {}
+    try:
+        return load_tfda_path(path)
+    except Exception:
+        return {}
 
 
 def save_tfda(data: dict) -> None:
@@ -307,6 +326,57 @@ def clear_unsafe_dose(entry: dict, reason: str) -> None:
     entry["dose_indication_specific"] = False
 
 
+def same_official_label_identity(current: dict, previous: dict) -> bool:
+    """Reuse prior dose only when TFDA label identity is demonstrably unchanged."""
+    if not isinstance(current, dict) or not isinstance(previous, dict):
+        return False
+    permit = clean(str(current.get("permit", "")))
+    prev_permit = clean(str(previous.get("permit", "")))
+    modified = clean(str(current.get("license_modified", "")))
+    prev_modified = clean(str(previous.get("license_modified", "")))
+    indication = clean(str(current.get("indication", "")))
+    prev_indication = clean(str(previous.get("indication", "")))
+    if not permit or not modified or not indication:
+        return False
+    return permit == prev_permit and modified == prev_modified and indication == prev_indication
+
+
+def reuse_previous_high_confidence(entry: dict, previous: dict) -> bool:
+    """Carry forward a previously validated dose only across an unchanged official label."""
+    if not same_official_label_identity(entry, previous):
+        return False
+    if previous.get("dose_confidence") != "high":
+        return False
+    if previous.get("dose_indication_specific") is not True:
+        return False
+    if not previous.get("dose_mentions"):
+        return False
+
+    carry_fields = (
+        "dose_mentions",
+        "frequency_mentions",
+        "dosage_excerpt",
+        "dose_source",
+        "dose_source_url",
+        "dose_indication_specific",
+        "dose_confidence",
+        "dose_match_basis",
+    )
+    for key in carry_fields:
+        if key in previous:
+            entry[key] = previous[key]
+        else:
+            entry.pop(key, None)
+
+    entry.pop("dose_withheld_reason", None)
+    entry["dose_reused_from_previous"] = True
+    entry["dose_reuse_reason"] = (
+        "Current TFDA PDF extraction unavailable; reused last validated dose because "
+        "permit, indication and official label modification date are unchanged."
+    )
+    return True
+
+
 def enrich_entry(entry: dict, cancer_id: str, pdf_text: str, source_url: str, aliases: dict) -> bool:
     section = dosage_section(pdf_text) if pdf_text else ""
     licence_cancers = indication_cancer_ids(str(entry.get("indication", "")), aliases)
@@ -359,6 +429,8 @@ def enrich_entry(entry: dict, cancer_id: str, pdf_text: str, source_url: str, al
 
 def main():
     data = load_tfda()
+    previous_data = load_previous_tfda()
+    previous_entries = previous_data.get("byIndicationId", {}) if isinstance(previous_data, dict) else {}
     aliases = load_json(CANCER_ALIASES, {})
     cancer_by_id = parse_curated_cancers()
     entries = data.get("byIndicationId", {})
@@ -385,6 +457,7 @@ def main():
                 pdf_cache[permit] = ("", type(exc).__name__)
 
     high_confidence = 0
+    reused_previous = 0
     withheld = 0
     parsed_pdfs = sum(1 for text, _ in pdf_cache.values() if text)
     for item_id, entry in entries.items():
@@ -393,7 +466,12 @@ def main():
         permit = str(entry.get("permit", ""))
         text, source = pdf_cache.get(permit, ("", ""))
         if enrich_entry(entry, cancer_by_id.get(item_id, ""), text, source, aliases):
+            entry.pop("dose_reused_from_previous", None)
+            entry.pop("dose_reuse_reason", None)
             high_confidence += 1
+        elif reuse_previous_high_confidence(entry, previous_entries.get(item_id, {})):
+            high_confidence += 1
+            reused_previous += 1
         else:
             withheld += 1
 
@@ -402,16 +480,20 @@ def main():
     meta["package_insert_pdf_parsed_count"] = parsed_pdfs
     meta["indication_dose_enriched_count"] = high_confidence
     meta["high_confidence_dose_count"] = high_confidence
+    meta["dose_reused_count"] = reused_previous
     meta["dose_withheld_count"] = withheld
     meta["dose_extraction_note"] = (
         "Dose/frequency is shown only for an explicit cancer-specific dosage subsection or a single-indication licence. "
-        "Multi-indication labels without a target-cancer dosage subsection are linked but dose is withheld."
+        "Multi-indication labels without a target-cancer dosage subsection are linked but dose is withheld. "
+        "A previously validated high-confidence dose may be carried forward only when permit, indication and "
+        "official label modification date are unchanged."
     )
     save_tfda(data)
     print(json.dumps({
         "pdf_attempted": attempted,
         "pdf_parsed": parsed_pdfs,
         "high_confidence_dose": high_confidence,
+        "reused_previous_dose": reused_previous,
         "dose_withheld": withheld,
     }, ensure_ascii=False))
 
