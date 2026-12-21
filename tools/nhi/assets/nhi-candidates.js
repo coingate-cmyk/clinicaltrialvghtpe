@@ -1,7 +1,7 @@
 window.NHI_CANDIDATES = {
   "meta": {
-    "fetched_at": "2026-12-14T17:19:53Z",
-    "source_update": "115.11.23",
+    "fetched_at": "2026-12-21T08:49:53Z",
+    "source_update": "",
     "source_url": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
     "note": "Official-section candidates only; not yet clinically curated."
   },
