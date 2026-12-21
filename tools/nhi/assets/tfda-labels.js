@@ -1,23 +1,24 @@
 window.TFDA_LABELS = {
   "meta": {
     "schema_version": "tfda-oncology-label-v1",
-    "fetched_at": "2026-12-14T18:59:18Z",
+    "fetched_at": "2026-12-21T10:50:30Z",
     "active_dataset": "https://data.gov.tw/dataset/9123",
     "insert_dataset": "https://data.gov.tw/dataset/9117",
-    "active_row_count": 25993,
-    "insert_row_count": 29954,
+    "active_row_count": 25999,
+    "insert_row_count": 29964,
     "curated_indication_count": 300,
     "matched_indication_count": 266,
     "review_count": 5,
     "note": "Dose/interval is derived only from official TFDA licence dosage text. Ambiguous mappings are withheld for review.",
     "combination_regimen_withheld_count": 14,
-    "multi_insert_link_normalized_count": 13,
+    "multi_insert_link_normalized_count": 4,
     "package_insert_pdf_attempted_count": 130,
-    "package_insert_pdf_parsed_count": 6,
+    "package_insert_pdf_parsed_count": 4,
     "indication_dose_enriched_count": 6,
     "high_confidence_dose_count": 6,
+    "dose_reused_count": 6,
     "dose_withheld_count": 257,
-    "dose_extraction_note": "Dose/frequency is shown only for an explicit cancer-specific dosage subsection or a single-indication licence. Multi-indication labels without a target-cancer dosage subsection are linked but dose is withheld."
+    "dose_extraction_note": "Dose/frequency is shown only for an explicit cancer-specific dosage subsection or a single-indication licence. Multi-indication labels without a target-cancer dosage subsection are linked but dose is withheld. A previously validated high-confidence dose may be carried forward only when permit, indication and official label modification date are unchanged."
   },
   "byIndicationId": {
     "btc-gemcitabine": {
@@ -38,20 +39,21 @@ window.TFDA_LABELS = {
         "每四週",
         "每三週"
       ],
-      "label_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第025681號",
       "license_modified": "2025/10/21",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 10,
       "label_urls": [
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_4131ccc0-6503-45f2-b60b-b5dd68b41706?c=2"
+        "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第025681號"
       ],
+      "dose_confidence": "high",
+      "dose_indication_specific": true,
       "dosage_excerpt": "6.6 膽道癌 \n建議劑量及給藥方式 \n使用單一藥物: \nGemcitabine 的建議劑量 1000 mg/m2,以靜脈輸注 30 分鐘。以四週為一治療週期,每週給藥一次,連續給藥三週,接著休\n息一週,重複以上的方式(每四週為一週期)接受治療,應依據病人發生毒性反應之嚴重程度,於治療週期間或治療週期內\n降低劑量。 \n併用其他藥物: \nGemcitabine 併用 cisplatin 時,以 21 天為一治療週期,以每週期的第 1, 8 天靜脈輸注 cisplatin 25 mg/m2,靜脈輸注 30 分鐘\n給予 Gemcitabine 1000 mg/m2。重複以上的方式(每三週為一週期)接受治療。每次給予化療之前應依據病人發生毒性反應之\n嚴重程度,適當的降低劑量。",
       "dose_source": "TFDA 官方仿單 PDF",
       "dose_source_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
-      "dose_indication_specific": true,
-      "dose_confidence": "high",
-      "dose_match_basis": "cancer-specific dosage subsection"
+      "dose_match_basis": "cancer-specific dosage subsection",
+      "dose_reused_from_previous": true,
+      "dose_reuse_reason": "Current TFDA PDF extraction unavailable; reused last validated dose because permit, indication and official label modification date are unchanged."
     },
     "btc-s1-gem": {
       "status": "regimen-components-required",
@@ -84,21 +86,21 @@ window.TFDA_LABELS = {
     "btc-pemigatinib": {
       "status": "matched",
       "drug": "Pemigatinib",
-      "permit": "衛部藥輸字第028063號",
-      "product_zh": "達伯坦錠4.5毫克",
-      "product_en": "PEMAZYRE Tablets 4.5 mg",
+      "permit": "衛部藥輸字第028064號",
+      "product_zh": "達伯坦錠9毫克",
+      "product_en": "PEMAZYRE Tablets 9 mg",
       "applicant": "台灣東洋藥品工業股份有限公司",
       "form": "錠劑",
       "indication": "適用於成人接受過全身性藥物治療、腫瘤具有FGFR2融合或重排、不可手術切除的局部晚期或轉移性膽管癌。",
       "dosage": "詳見仿單",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028063號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028064號",
       "license_modified": "2025/11/26",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 6,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028063號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028064號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -350,20 +352,21 @@ window.TFDA_LABELS = {
         "175 mg/m2"
       ],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第025681號",
       "license_modified": "2025/10/21",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 10,
       "label_urls": [
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_4131ccc0-6503-45f2-b60b-b5dd68b41706?c=2"
+        "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第025681號"
       ],
+      "dose_confidence": "high",
+      "dose_indication_specific": true,
       "dosage_excerpt": "6.2 乳癌 \n建議劑量及給藥方式 \nGemcitabine 的建議劑量為 1250 mg/m2,於 21 天週期的第 1、8 天靜脈輸注 Gemcitabine 30 分鐘,包含 Paclitaxel。第一天\n輸注 Gemcitabine 前,應先輸注 Paclitaxel 175 mg/m2 3 小時。 \n劑量調整 \n若發生骨髓抑制,應依據表十四調整 Gemcitabine 劑量(見【警語及注意事項】(8.2))。非血液不良反應之建議處理方式請見\n【劑量與給藥方式】(6.7)。 \n表十四、乳癌治療,依治療日期發生骨髓抑制,Gemcitabine 劑量調降建議 \n治療的日期 顆粒性白血球之絕對值(x106/升) 血小板數(x106/升) 全劑量之百分比 \n第 1 天 ≥1500 且 ≥100,000 100 \n <1500 或 <100,000 暫停給藥 \n第 8 天 ≥1200 且 ≥75,000 100 \n 1000-1299 或 50,000-75,000 75 \n 700-999 且 ≥50,000 50 \n <700 或 <50,000 暫停給藥",
       "dose_source": "TFDA 官方仿單 PDF",
       "dose_source_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
-      "dose_indication_specific": true,
-      "dose_confidence": "high",
-      "dose_match_basis": "cancer-specific dosage subsection"
+      "dose_match_basis": "cancer-specific dosage subsection",
+      "dose_reused_from_previous": true,
+      "dose_reuse_reason": "Current TFDA PDF extraction unavailable; reused last validated dose because permit, indication and official label modification date are unchanged."
     },
     "bc-paclitaxel": {
       "status": "matched",
@@ -534,21 +537,21 @@ window.TFDA_LABELS = {
     "bc-olaparib-adjuvant": {
       "status": "matched",
       "drug": "Olaparib",
-      "permit": "衛部藥輸字第027445號",
-      "product_zh": "令癌莎膜衣錠100毫克",
-      "product_en": "Lynparza Film-coated Tablets 100mg",
+      "permit": "衛部藥輸字第027446號",
+      "product_zh": "令癌莎膜衣錠150毫克",
+      "product_en": "Lynparza Film-coated Tablets 150mg",
       "applicant": "臺灣阿斯特捷利康股份有限公司",
       "form": "膜衣錠",
       "indication": "１、單一療法可用於： ● 晚期高度惡性上皮卵巢癌、輸卵管腫瘤或原發性腹膜癌，且具遺傳性或體細胞BRCA1/2 (germlineorsomatic BRCA1/2)致病性或疑似致病性突變，對第一線含鉑化療有反應(完全反應或部分反應)之成年病人作為維持治療。 ● 對先前含鉑藥物敏感且復發之高度惡性上皮卵巢、輸卵管腫瘤或原發性腹膜癌，在復發後對含鉑化療有反應(完全反應或部分反應)之成人病人，作為維持治療。 ２、併用bevacizumab可用於晚期高度惡性上皮卵巢癌、輸卵管腫瘤或原發性腹膜癌，且對第一線含鉑化療合併bevacizumab有反應(完全反應或部分反應)之成年病人，做為維持治療。且其癌症帶有下列任一定義的DNA同源修復系統缺失 (homologous recombination deficiency, HRD)： ● 致病性或疑似致病性 BRCA 突變，及/或 ● 基因體不穩定(genomic instability)。 ３、適用於曾接受前導性化療或術後輔助性化療，且具遺傳性BRCA1/2(germline BRCA1/2)突變併HER2陰性而有高復發風險之早期乳癌成年病人術後輔助治療。 ４、單一療法可用於治療曾接受前導性、術後輔助性或轉移性化療，且具遺傳性BRCA1/2 (germline BRCA1/2)致病性或疑似致病性突變的HER2(-)轉移性乳癌成人病人。針對荷爾蒙受體陽性的乳癌病人，本品應在曾經接受過荷爾蒙治療、或不適合使用荷爾蒙治療之狀況下使用。 ５、單一療法之維持治療，可用於遺傳性BRCA突變且經第一線含鉑化療至少16週後疾病未惡化之轉移性胰腺癌成年病人。 ６、單一療法用於去勢療法無效的轉移性攝護腺癌(mCRPC)，且具BRCA1/2(遺傳性及/或體細胞)致病性或疑似致病性突變、先前曾接受新荷爾蒙藥物(novel hormonal agents)治療後惡化之成人病人。 ７、併用abiraterone及prednisone或prednisolone，用於治療轉移性去勢療法抗性攝護腺癌且尚未需要使用化學治療的成人病人。 ８、與durvalumab併用，可作為durvalumab合併含鉑化療的第一線治療後，其病情未惡化之原發性晚期或復發性子宮內膜癌之錯配修復功能正常 (Mismatch Repair Proficient, pMMR)的成人病人維持治療。",
       "dosage": "請參閱仿單",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027445號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027446號",
       "license_modified": "2025/11/01",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 4,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027445號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027446號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -658,21 +661,21 @@ window.TFDA_LABELS = {
     "bc-palbo-fulvestrant": {
       "status": "matched",
       "drug": "Palbociclib",
-      "permit": "衛部藥輸字第027103號",
-      "product_zh": "愛乳適 膠囊100毫克",
-      "product_en": "IBRANCE Capsules 100 mg",
+      "permit": "衛部藥輸字第027102號",
+      "product_zh": "愛乳適 膠囊75毫克",
+      "product_en": "IBRANCE Capsules 75 mg",
       "applicant": "輝瑞大藥廠股份有限公司",
       "form": "膠囊劑",
       "indication": "一、 HER2陰性乳癌 1. 對於荷爾蒙受體為陽性、第二型人類表皮生長因子接受體(HER2)呈陰性之局部晚期或轉移性乳癌之婦女或男性，本品可與芳香環轉化酶抑制劑(aromatase inhibitor)合併使用。 2. 對於荷爾蒙受體為陽性、第二型人類表皮生長因子接受體(HER2)呈陰性之局部晚期或轉移性乳癌之病人，本品可合併fulvestrant 用於先前曾接受過內分泌治療者。 二、 HER2陽性乳癌：對於接受誘導治療後之荷爾蒙受體為陽性、第二型人類表皮生長因子接受體(HER2)呈陽性之局部晚期或轉移性乳癌成人病人，本品可合併trastuzumab及內分泌治療，可併用或不併用pertuzumab，作為維持治療。 說明：停經前/停經前後(pre/perimenopause)婦女，接受內分泌治療應合併黃體生成素-釋放激素(luteinizing hormone-releasing hormone；LHRH)致效劑。",
       "dosage": "詳細內容請參閱仿單",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027103號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027102號",
       "license_modified": "2026/12/04",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 12,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027103號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027102號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -681,21 +684,21 @@ window.TFDA_LABELS = {
     "bc-alpelisib": {
       "status": "matched",
       "drug": "Alpelisib",
-      "permit": "衛部藥輸字第027995號",
-      "product_zh": "愛克利150毫克膜衣錠",
-      "product_en": "PIQRAY 150 mg Film-Coated Tablets",
+      "permit": "衛部藥輸字第027994號",
+      "product_zh": "愛克利50毫克膜衣錠",
+      "product_en": "PIQRAY 50 mg Film-Coated Tablets",
       "applicant": "台灣諾華股份有限公司",
       "form": "膜衣錠",
       "indication": "與fulvestrant併用可治療患有荷爾蒙受體(HR)陽性、第二型人類表皮生長因子受體(HER2)陰性及PIK3CA突變的局部晚期或轉移性乳癌，且曾接受內分泌治療但疾病惡化的停經後女性及男性病人。",
       "dosage": "詳見中文仿單擬稿。",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027995號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027994號",
       "license_modified": "2025/07/14",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 9,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027995號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027994號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -1168,21 +1171,21 @@ window.TFDA_LABELS = {
     "mpn-momelotinib": {
       "status": "matched",
       "drug": "Momelotinib",
-      "permit": "衛部藥輸字第028861號",
-      "product_zh": "奧莫嘉膜衣錠150毫克",
-      "product_en": "OMJJARA Film-Coated Tablets 150 mg",
+      "permit": "衛部藥輸字第028860號",
+      "product_zh": "奧莫嘉膜衣錠100毫克",
+      "product_en": "OMJJARA Film-Coated Tablets 100 mg",
       "applicant": "荷商葛蘭素史克藥廠股份有限公司台灣分公司",
       "form": "膜衣錠",
       "indication": "適用於有貧血的中度或高風險骨髓纖維化(包括原發性骨髓纖維化、真性紅血球增多症後骨髓纖維化、或血小板增多症後骨髓纖維化)成人病人。",
       "dosage": "詳見仿單",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028861號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028860號",
       "license_modified": "2025/02/10",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 6,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028861號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028860號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -1809,21 +1812,21 @@ window.TFDA_LABELS = {
     "meso-pemetrexed-cisplatin": {
       "status": "matched",
       "drug": "Pemetrexed",
-      "permit": "衛部藥製字第060995號",
-      "product_zh": "伏肺瘤凍晶注射劑",
-      "product_en": "Apeta Lyo-Injection",
-      "applicant": "永信藥品工業股份有限公司",
+      "permit": "衛署藥輸字第024874號",
+      "product_zh": "愛寧達注射劑 100 毫克",
+      "product_en": "Alimta for Injection 100mg",
+      "applicant": "美時化學製藥股份有限公司",
       "form": "凍晶注射劑",
-      "indication": "1.併用cisplatin 是治療局部晚期或轉移性非小細胞肺癌(顯著鱗狀細胞組織型除外)之第一線化療用藥。 2單一藥物是局部晚期或轉移性非小細胞肺癌(顯著鱗狀細胞組織型除外)病人接受4 個週期含鉑藥物的第一線化療後疾病並未惡化之維持療法。 3.單一藥物是治療局部晚期或轉移性非小細胞肺癌(顯著鱗狀細胞組織型除外)之第二線治療用藥。 4.與pembrolizumab及含鉑化學療法併用，做為轉移性，不具有EGFR或ALK腫瘤基因異常之非鱗狀非小細胞肺癌的第一線治療藥物。 5.與cisplatin 併用於治療惡性肋膜間質細胞瘤。",
-      "dosage": "請詳見仿單",
+      "indication": "1.ALIMTA 併用cisplatin 是治療局部晚期或轉移性非小細胞肺癌(顯著鱗狀細胞組織型除外)之第一線化療用藥。2. ALIMTA 單一藥物是局部晚期或轉移性非小細胞肺癌(顯著鱗狀細胞組織型除外)病人接受4 個週期含鉑藥物的第一線化療後疾病並未惡化之維持療法。3. ALIMTA 單一藥物是治療局部晚期或轉移性非小細胞肺癌(顯著鱗狀細胞組織型除外)之第二線治療用藥。4. ALIMTA與pembrolizumab及含鉑化學療法併用，做為轉移性，不具有EGFR或ALK腫瘤基因異常之非鱗狀非小細胞肺癌的第一線治療藥物。5. ALIMTA 與cisplatin 併用於治療惡性肋膜間質細胞瘤。",
+      "dosage": "詳見仿單",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥製字第060995號",
-      "license_modified": "2026/07/25",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第024874號",
+      "license_modified": "2026/12/14",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 23,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥製字第060995號"
+        "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第024874號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -2129,20 +2132,21 @@ window.TFDA_LABELS = {
         "800 mg/m2"
       ],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第025681號",
       "license_modified": "2025/10/21",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 10,
       "label_urls": [
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_4131ccc0-6503-45f2-b60b-b5dd68b41706?c=2"
+        "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第025681號"
       ],
+      "dose_confidence": "high",
+      "dose_indication_specific": true,
       "dosage_excerpt": "6.1 卵巢癌 \n建議劑量及給藥方式 \nGemcitabine 的建議劑量為 1000 mg/m2,於 21 天週期的第 1、8 天靜脈輸注 Gemcitabine 30 分鐘。第一天輸注 Gemcitabine\n後,再靜脈輸注 Carboplatin AUC 4。請參閱 Carboplatin 仿單以獲取其他資訊。 \n劑量調整 \n若發生骨髓抑制,應依據表十二及表十三之基準調整 Gemcitabine 劑量(見【警語及注意事項】(8.2))。非血液不良反應之建\n議處理方式請見【劑量與給藥方式】(6.7)。 \n表十二、卵巢癌治療,依治療日期發生骨髓抑制,Gemcitabine 劑量調降基準 \n治療的日期 顆粒性白血球之絕對值(x106/升) 血小板數(x106/升) 全劑量之百分比 \n第 1 天 ≥1500 且 ≥100,000 100 \n <1500 或 <100,000 延遲治療週期 \n第 8 天 ≥1500 且 ≥100,000 100 \n 1000-1499 或 75,000-99,999 50 \n <1000 或 <75,000 暫停給藥 \n表十三、卵巢癌治療前一個週期若骨髓抑制,Gemcitabine 之劑量調整 \n發生時間 治療週期內發生骨髓抑制 劑量調整 \n第 1 次發生 \n 顆粒性白血球之絕對值<500x106/L 超過 5 天 \n 顆粒性白血球之絕對值<100x106/L 超過 3 天 \n 發熱性嗜中性白血球減少症 \n 血小板數<25000x106/L \n 因毒性導致療程延遲超過一週 \n第 1、8 天的 Gemcitabine 劑\n量永久地降為 800 mg/m2 \n再次發生 若起始劑量已調降,但上述毒性反應仍發生 Gemcitabine 劑量永久地降為 800 mg/m2,僅於第 1 天輸注",
       "dose_source": "TFDA 官方仿單 PDF",
       "dose_source_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
-      "dose_indication_specific": true,
-      "dose_confidence": "high",
-      "dose_match_basis": "cancer-specific dosage subsection"
+      "dose_match_basis": "cancer-specific dosage subsection",
+      "dose_reused_from_previous": true,
+      "dose_reuse_reason": "Current TFDA PDF extraction unavailable; reused last validated dose because permit, indication and official label modification date are unchanged."
     },
     "ov-paclitaxel": {
       "status": "matched",
@@ -2267,21 +2271,21 @@ window.TFDA_LABELS = {
     "ov-olaparib-maint": {
       "status": "matched",
       "drug": "Olaparib",
-      "permit": "衛部藥輸字第027445號",
-      "product_zh": "令癌莎膜衣錠100毫克",
-      "product_en": "Lynparza Film-coated Tablets 100mg",
+      "permit": "衛部藥輸字第027446號",
+      "product_zh": "令癌莎膜衣錠150毫克",
+      "product_en": "Lynparza Film-coated Tablets 150mg",
       "applicant": "臺灣阿斯特捷利康股份有限公司",
       "form": "膜衣錠",
       "indication": "１、單一療法可用於： ● 晚期高度惡性上皮卵巢癌、輸卵管腫瘤或原發性腹膜癌，且具遺傳性或體細胞BRCA1/2 (germlineorsomatic BRCA1/2)致病性或疑似致病性突變，對第一線含鉑化療有反應(完全反應或部分反應)之成年病人作為維持治療。 ● 對先前含鉑藥物敏感且復發之高度惡性上皮卵巢、輸卵管腫瘤或原發性腹膜癌，在復發後對含鉑化療有反應(完全反應或部分反應)之成人病人，作為維持治療。 ２、併用bevacizumab可用於晚期高度惡性上皮卵巢癌、輸卵管腫瘤或原發性腹膜癌，且對第一線含鉑化療合併bevacizumab有反應(完全反應或部分反應)之成年病人，做為維持治療。且其癌症帶有下列任一定義的DNA同源修復系統缺失 (homologous recombination deficiency, HRD)： ● 致病性或疑似致病性 BRCA 突變，及/或 ● 基因體不穩定(genomic instability)。 ３、適用於曾接受前導性化療或術後輔助性化療，且具遺傳性BRCA1/2(germline BRCA1/2)突變併HER2陰性而有高復發風險之早期乳癌成年病人術後輔助治療。 ４、單一療法可用於治療曾接受前導性、術後輔助性或轉移性化療，且具遺傳性BRCA1/2 (germline BRCA1/2)致病性或疑似致病性突變的HER2(-)轉移性乳癌成人病人。針對荷爾蒙受體陽性的乳癌病人，本品應在曾經接受過荷爾蒙治療、或不適合使用荷爾蒙治療之狀況下使用。 ５、單一療法之維持治療，可用於遺傳性BRCA突變且經第一線含鉑化療至少16週後疾病未惡化之轉移性胰腺癌成年病人。 ６、單一療法用於去勢療法無效的轉移性攝護腺癌(mCRPC)，且具BRCA1/2(遺傳性及/或體細胞)致病性或疑似致病性突變、先前曾接受新荷爾蒙藥物(novel hormonal agents)治療後惡化之成人病人。 ７、併用abiraterone及prednisone或prednisolone，用於治療轉移性去勢療法抗性攝護腺癌且尚未需要使用化學治療的成人病人。 ８、與durvalumab併用，可作為durvalumab合併含鉑化療的第一線治療後，其病情未惡化之原發性晚期或復發性子宮內膜癌之錯配修復功能正常 (Mismatch Repair Proficient, pMMR)的成人病人維持治療。",
       "dosage": "請參閱仿單",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027445號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027446號",
       "license_modified": "2025/11/01",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 4,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027445號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027446號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -2949,21 +2953,21 @@ window.TFDA_LABELS = {
     "aml-momelotinib-exclusion": {
       "status": "generic-label",
       "drug": "Momelotinib",
-      "permit": "衛部藥輸字第028861號",
-      "product_zh": "奧莫嘉膜衣錠150毫克",
-      "product_en": "OMJJARA Film-Coated Tablets 150 mg",
+      "permit": "衛部藥輸字第028860號",
+      "product_zh": "奧莫嘉膜衣錠100毫克",
+      "product_en": "OMJJARA Film-Coated Tablets 100 mg",
       "applicant": "荷商葛蘭素史克藥廠股份有限公司台灣分公司",
       "form": "膜衣錠",
       "indication": "適用於有貧血的中度或高風險骨髓纖維化(包括原發性骨髓纖維化、真性紅血球增多症後骨髓纖維化、或血小板增多症後骨髓纖維化)成人病人。",
       "dosage": "詳見仿單",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028861號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028860號",
       "license_modified": "2025/02/10",
       "match_basis": "成分（跨適應症仿單）",
       "candidate_count": 6,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028861號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028860號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -3248,21 +3252,21 @@ window.TFDA_LABELS = {
     "cml-asciminib": {
       "status": "matched",
       "drug": "Asciminib",
-      "permit": "衛部藥輸字第028556號",
-      "product_zh": "欣覓力40毫克膜衣錠",
-      "product_en": "Scemblix 40mg Film-Coated Tablets",
+      "permit": "衛部藥輸字第028555號",
+      "product_zh": "欣覓力20毫克膜衣錠",
+      "product_en": "Scemblix 20mg Film-Coated Tablets",
       "applicant": "台灣諾華股份有限公司",
       "form": "膜衣錠",
-      "indication": "１、治療新診斷的慢性期費城染色體陽性之慢性骨髓性白血病(Ph+CML-CP)成人病人。２、治療曾接受酪胺酸激酶抑制劑治療的慢性期費城染色體陽性之慢性骨髓性白血病(Ph+CML-CP)成人病人。３、治療慢性期費城染色體陽性且帶有T315I突變之慢性骨髓性白血病(Ph+CML-CP with T315I mutation)成人病人。",
+      "indication": "１、治療新診斷的慢性期費城染色體陽性之慢性骨髓性白血病(Ph+CML-CP)成人病人。 ２、治療曾接受酪胺酸激酶抑制劑治療的慢性期費城染色體陽性之慢性骨髓性白血病(Ph+CML-CP)成人病人。 ３、治療慢性期費城染色體陽性且帶有T315I突變之慢性骨髓性白血病(Ph+CML-CP with T315I mutation)成人病人。",
       "dosage": "詳見仿單。",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028556號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028555號",
       "license_modified": "2025/10/28",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 9,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028556號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第028555號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -3353,20 +3357,21 @@ window.TFDA_LABELS = {
         "每 4 週",
         "每 3 週"
       ],
-      "label_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第025681號",
       "license_modified": "2025/10/21",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 10,
       "label_urls": [
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_4131ccc0-6503-45f2-b60b-b5dd68b41706?c=2"
+        "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第025681號"
       ],
+      "dose_confidence": "high",
+      "dose_indication_specific": true,
       "dosage_excerpt": "6.3 非小細胞肺癌 \n建議劑量及給藥方式 \n每 4 週為一週期的治療方式 \nGemcitabine 的建議劑量為 1000 mg/m2,於第 1、8、15 天,靜脈輸注 30 分鐘給予 Gemcitabine 與 Cisplatin 療程;第一天輸\n注完 Gemcitabine 後再靜脈給予 Cisplatin 100 mg/m2。 \n每 3 週為一週期的治療方式 \nGemcitabine 的建議劑量為 1250 mg/m2,於第 1、8 天靜脈輸注 30 分鐘給予 Gemcitabine 與 Cisplatin 療程;第一天輸注完\nGemcitabine 後再靜脈給予 Cisplatin 100 mg/m2。 \n劑量調整 \n若發生骨髓抑制,應依據表十五調整劑量(見【警語及注意事項】(8.2))。非血液不良反應之建議處理方式請見【劑量與給\n藥方式】(6.7)。",
       "dose_source": "TFDA 官方仿單 PDF",
       "dose_source_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
-      "dose_indication_specific": true,
-      "dose_confidence": "high",
-      "dose_match_basis": "cancer-specific dosage subsection"
+      "dose_match_basis": "cancer-specific dosage subsection",
+      "dose_reused_from_previous": true,
+      "dose_reuse_reason": "Current TFDA PDF extraction unavailable; reused last validated dose because permit, indication and official label modification date are unchanged."
     },
     "lc-paclitaxel": {
       "status": "matched",
@@ -3463,21 +3468,21 @@ window.TFDA_LABELS = {
     "lc-pemetrexed": {
       "status": "matched",
       "drug": "Pemetrexed",
-      "permit": "衛部藥製字第060995號",
-      "product_zh": "伏肺瘤凍晶注射劑",
-      "product_en": "Apeta Lyo-Injection",
-      "applicant": "永信藥品工業股份有限公司",
+      "permit": "衛署藥輸字第024874號",
+      "product_zh": "愛寧達注射劑 100 毫克",
+      "product_en": "Alimta for Injection 100mg",
+      "applicant": "美時化學製藥股份有限公司",
       "form": "凍晶注射劑",
-      "indication": "1.併用cisplatin 是治療局部晚期或轉移性非小細胞肺癌(顯著鱗狀細胞組織型除外)之第一線化療用藥。 2單一藥物是局部晚期或轉移性非小細胞肺癌(顯著鱗狀細胞組織型除外)病人接受4 個週期含鉑藥物的第一線化療後疾病並未惡化之維持療法。 3.單一藥物是治療局部晚期或轉移性非小細胞肺癌(顯著鱗狀細胞組織型除外)之第二線治療用藥。 4.與pembrolizumab及含鉑化學療法併用，做為轉移性，不具有EGFR或ALK腫瘤基因異常之非鱗狀非小細胞肺癌的第一線治療藥物。 5.與cisplatin 併用於治療惡性肋膜間質細胞瘤。",
-      "dosage": "請詳見仿單",
+      "indication": "1.ALIMTA 併用cisplatin 是治療局部晚期或轉移性非小細胞肺癌(顯著鱗狀細胞組織型除外)之第一線化療用藥。2. ALIMTA 單一藥物是局部晚期或轉移性非小細胞肺癌(顯著鱗狀細胞組織型除外)病人接受4 個週期含鉑藥物的第一線化療後疾病並未惡化之維持療法。3. ALIMTA 單一藥物是治療局部晚期或轉移性非小細胞肺癌(顯著鱗狀細胞組織型除外)之第二線治療用藥。4. ALIMTA與pembrolizumab及含鉑化學療法併用，做為轉移性，不具有EGFR或ALK腫瘤基因異常之非鱗狀非小細胞肺癌的第一線治療藥物。5. ALIMTA 與cisplatin 併用於治療惡性肋膜間質細胞瘤。",
+      "dosage": "詳見仿單",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥製字第060995號",
-      "license_modified": "2026/07/25",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第024874號",
+      "license_modified": "2026/12/14",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 23,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥製字第060995號"
+        "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第024874號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -3756,14 +3761,14 @@ window.TFDA_LABELS = {
       "dosage": "請詳閱說明書後使用",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_55fa4b80-4196-4490-94cf-41a5dbffb7fb?c=2",
+      "label_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_0f149194-d9ef-4109-8de5-5add10fd11be?c=2",
       "license_modified": "2026/07/28",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 6,
       "label_urls": [
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_55fa4b80-4196-4490-94cf-41a5dbffb7fb?c=2",
         "https://mcp.fda.gov.tw/insert/pdfcasefile/i_0f149194-d9ef-4109-8de5-5add10fd11be?c=2",
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_95f480d6-7470-47c1-9dcd-de1fbb677668?c=2"
+        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_95f480d6-7470-47c1-9dcd-de1fbb677668?c=2",
+        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_55fa4b80-4196-4490-94cf-41a5dbffb7fb?c=2"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "single-indication dosage section found but no reliable dose token was extracted",
@@ -4631,14 +4636,12 @@ window.TFDA_LABELS = {
       "dosage": "請詳見仿單",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_9b4f9e56-6863-4d9f-b3ca-c9bc02c37cff?c=2",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛署藥製字第057269號",
       "license_modified": "2022/12/05",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 6,
       "label_urls": [
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_9b4f9e56-6863-4d9f-b3ca-c9bc02c37cff?c=2",
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_9ffad820-4de8-48f4-ace7-7f08b95f4bae?c=2",
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_4f1a4a8f-0405-4f94-8251-1fff4ccaed6a?c=2"
+        "https://mcp.fda.gov.tw/exportpdf/衛署藥製字第057269號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -4693,21 +4696,21 @@ window.TFDA_LABELS = {
     "mm-pomalidomide": {
       "status": "matched",
       "drug": "Pomalidomide",
-      "permit": "衛部藥輸字第026839號",
-      "product_zh": "鉑美特膠囊4毫克",
-      "product_en": "POMALYST 4mg capsules",
+      "permit": "衛部藥輸字第026840號",
+      "product_zh": "鉑美特膠囊3毫克",
+      "product_en": "POMALYST 3mg capsules",
       "applicant": "台灣必治妥施貴寶股份有限公司",
       "form": "膠囊劑",
       "indication": "POMALYST與bortezomib及dexamethasone 合併使用適用於治療先前曾接受至少一種治療(包括lenalidomide)的多發性骨髓瘤成人病人。POMALYST是一種thalidomide類似物，與dexamethasone合併使用，核准用於多發性骨髓瘤病人，且先前接受過含 lenalidomide和bortezomib在內的至少兩種療法，且確認完成前次治療時或結束治療後六十天內發生疾病惡化(disease progression)。",
       "dosage": "請詳見仿單內容",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第026839號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第026840號",
       "license_modified": "2026/05/22",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 16,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第026839號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第026840號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -4716,21 +4719,21 @@ window.TFDA_LABELS = {
     "mm-carfilzomib": {
       "status": "matched",
       "drug": "Carfilzomib",
-      "permit": "衛部藥輸字第027068號",
-      "product_zh": "凱博斯凍晶注射劑",
-      "product_en": "Kyprolis for injection",
+      "permit": "衛部藥輸字第027490號",
+      "product_zh": "凱博斯凍晶注射劑30毫克",
+      "product_en": "Kyprolis for injection 30mg",
       "applicant": "台灣安進藥品有限公司",
       "form": "凍晶注射劑",
       "indication": "復發型或頑固型多發性骨髓瘤 與下列藥物併用，治療之前曾用過 1 到 3 種療法之復發型或頑固型多發性骨髓瘤成年病人： • Lenalidomide 和 dexamethasone；或 • Dexamethasone；或 • 靜脈注射劑型Daratumumab 和 dexamethasone；或 • 皮下注射劑型Daratumumab 和 dexamethasone。",
       "dosage": "詳見仿單",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027068號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027490號",
       "license_modified": "2026/07/08",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 5,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027068號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027490號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -4934,20 +4937,21 @@ window.TFDA_LABELS = {
         "1000 mg/m2"
       ],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第025681號",
       "license_modified": "2025/10/21",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 10,
       "label_urls": [
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_4131ccc0-6503-45f2-b60b-b5dd68b41706?c=2"
+        "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第025681號"
       ],
+      "dose_confidence": "high",
+      "dose_indication_specific": true,
       "dosage_excerpt": "6.4 胰臟癌 \n建議劑量及給藥方式 \nGemcitabine 的建議劑量為 1000 mg/m2 的劑量以 30 分鐘靜脈輸注,建議給藥方式為: \n第 1 至 8 週:每週一次連續給藥 7 週,接著休息一週。 \n第 8 週以後:每週給藥一次,於 28 天週期的第 1、8、15 天給予 Gemcitabine。 \n劑量調整 \n若發生骨髓抑制,應依據表十五調整劑量(見【警語及注意事項】(8.2))。非血液不良反應之建議處理方式請見【劑量與給\n藥方式】(6.7)。 \n使用 Gemcitabine 之病人,每次給藥前應測量 CBC (complete blood count,全血球數),包括白血球分類與血小板數目。若\n發現骨髓抑制之現象,應依據表十五調整劑量或暫停給藥。",
       "dose_source": "TFDA 官方仿單 PDF",
       "dose_source_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
-      "dose_indication_specific": true,
-      "dose_confidence": "high",
-      "dose_match_basis": "cancer-specific dosage subsection"
+      "dose_match_basis": "cancer-specific dosage subsection",
+      "dose_reused_from_previous": true,
+      "dose_reuse_reason": "Current TFDA PDF extraction unavailable; reused last validated dose because permit, indication and official label modification date are unchanged."
     },
     "pc-abraxane": {
       "status": "not-found",
@@ -5088,17 +5092,15 @@ window.TFDA_LABELS = {
       "dosage": "請詳見仿單",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_d560d62e-b6d4-417a-b9df-c450a96e07f1?c=2",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第026239號",
       "license_modified": "2026/10/16",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 8,
       "label_urls": [
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_d560d62e-b6d4-417a-b9df-c450a96e07f1?c=2",
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_d045a19b-97a5-4955-9c37-1d1c65bb8d3f?c=2",
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_4f7bc1a6-0070-4d5c-9628-42347865f201?c=2"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第026239號"
       ],
       "dose_confidence": "withheld",
-      "dose_withheld_reason": "single-indication dosage section found but no reliable dose token was extracted",
+      "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
       "dose_indication_specific": false
     },
     "pc-docetaxel": {
@@ -5380,21 +5382,21 @@ window.TFDA_LABELS = {
     "pc-olaparib-mcrpc": {
       "status": "matched",
       "drug": "Olaparib",
-      "permit": "衛部藥輸字第027445號",
-      "product_zh": "令癌莎膜衣錠100毫克",
-      "product_en": "Lynparza Film-coated Tablets 100mg",
+      "permit": "衛部藥輸字第027446號",
+      "product_zh": "令癌莎膜衣錠150毫克",
+      "product_en": "Lynparza Film-coated Tablets 150mg",
       "applicant": "臺灣阿斯特捷利康股份有限公司",
       "form": "膜衣錠",
       "indication": "１、單一療法可用於： ● 晚期高度惡性上皮卵巢癌、輸卵管腫瘤或原發性腹膜癌，且具遺傳性或體細胞BRCA1/2 (germlineorsomatic BRCA1/2)致病性或疑似致病性突變，對第一線含鉑化療有反應(完全反應或部分反應)之成年病人作為維持治療。 ● 對先前含鉑藥物敏感且復發之高度惡性上皮卵巢、輸卵管腫瘤或原發性腹膜癌，在復發後對含鉑化療有反應(完全反應或部分反應)之成人病人，作為維持治療。 ２、併用bevacizumab可用於晚期高度惡性上皮卵巢癌、輸卵管腫瘤或原發性腹膜癌，且對第一線含鉑化療合併bevacizumab有反應(完全反應或部分反應)之成年病人，做為維持治療。且其癌症帶有下列任一定義的DNA同源修復系統缺失 (homologous recombination deficiency, HRD)： ● 致病性或疑似致病性 BRCA 突變，及/或 ● 基因體不穩定(genomic instability)。 ３、適用於曾接受前導性化療或術後輔助性化療，且具遺傳性BRCA1/2(germline BRCA1/2)突變併HER2陰性而有高復發風險之早期乳癌成年病人術後輔助治療。 ４、單一療法可用於治療曾接受前導性、術後輔助性或轉移性化療，且具遺傳性BRCA1/2 (germline BRCA1/2)致病性或疑似致病性突變的HER2(-)轉移性乳癌成人病人。針對荷爾蒙受體陽性的乳癌病人，本品應在曾經接受過荷爾蒙治療、或不適合使用荷爾蒙治療之狀況下使用。 ５、單一療法之維持治療，可用於遺傳性BRCA突變且經第一線含鉑化療至少16週後疾病未惡化之轉移性胰腺癌成年病人。 ６、單一療法用於去勢療法無效的轉移性攝護腺癌(mCRPC)，且具BRCA1/2(遺傳性及/或體細胞)致病性或疑似致病性突變、先前曾接受新荷爾蒙藥物(novel hormonal agents)治療後惡化之成人病人。 ７、併用abiraterone及prednisone或prednisolone，用於治療轉移性去勢療法抗性攝護腺癌且尚未需要使用化學治療的成人病人。 ８、與durvalumab併用，可作為durvalumab合併含鉑化療的第一線治療後，其病情未惡化之原發性晚期或復發性子宮內膜癌之錯配修復功能正常 (Mismatch Repair Proficient, pMMR)的成人病人維持治療。",
       "dosage": "請參閱仿單",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027445號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027446號",
       "license_modified": "2025/11/01",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 4,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027445號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027446號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -5501,21 +5503,21 @@ window.TFDA_LABELS = {
     "thy-cabozantinib": {
       "status": "matched",
       "drug": "Cabozantinib",
-      "permit": "衛部藥輸字第027511號",
-      "product_zh": "癌必定膜衣錠 20毫克",
-      "product_en": "CABOMETYX film-coated tablet 20mg",
+      "permit": "衛部藥輸字第027513號",
+      "product_zh": "癌必定膜衣錠 60毫克",
+      "product_en": "CABOMETYX film-coated tablet 60mg",
       "applicant": "法商益普生股份有限公司台灣分公司",
       "form": "膜衣錠",
       "indication": "1. 腎細胞癌：單一療法適用於：(1)未曾接受治療的中度/重度風險晚期腎細胞癌病人。(2)先前經抗血管新生療法治療 (anti-angiogenic therapy) 的晚期腎細胞癌病人。本品與nivolumab合併療法適用於未曾接受治療的晚期腎細胞癌病人。 2. 肝細胞癌：適用於曾接受sorafenib治療之肝細胞癌病人。 3. 分化型甲狀腺癌：適用於12歲以上曾接受VEGFR標靶治療後惡化、放射碘治療無效或不適用放射碘治療的局部晚期或轉移性分化型甲狀腺癌病人。 4. 神經內分泌腫瘤：適用於12歲以上曾接受治療之無法切除、局部晚期或轉移性、分化良好的胰臟神經內分泌腫瘤(pNET)及胰臟外神經內分泌腫瘤(epNET)病人。",
       "dosage": "詳見仿單。",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027511號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027513號",
       "license_modified": "2025/09/25",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 12,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027511號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027513號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -5689,21 +5691,21 @@ window.TFDA_LABELS = {
     "rcc-cabozantinib-1l": {
       "status": "matched",
       "drug": "Cabozantinib",
-      "permit": "衛部藥輸字第027511號",
-      "product_zh": "癌必定膜衣錠 20毫克",
-      "product_en": "CABOMETYX film-coated tablet 20mg",
+      "permit": "衛部藥輸字第027513號",
+      "product_zh": "癌必定膜衣錠 60毫克",
+      "product_en": "CABOMETYX film-coated tablet 60mg",
       "applicant": "法商益普生股份有限公司台灣分公司",
       "form": "膜衣錠",
       "indication": "1. 腎細胞癌：單一療法適用於：(1)未曾接受治療的中度/重度風險晚期腎細胞癌病人。(2)先前經抗血管新生療法治療 (anti-angiogenic therapy) 的晚期腎細胞癌病人。本品與nivolumab合併療法適用於未曾接受治療的晚期腎細胞癌病人。 2. 肝細胞癌：適用於曾接受sorafenib治療之肝細胞癌病人。 3. 分化型甲狀腺癌：適用於12歲以上曾接受VEGFR標靶治療後惡化、放射碘治療無效或不適用放射碘治療的局部晚期或轉移性分化型甲狀腺癌病人。 4. 神經內分泌腫瘤：適用於12歲以上曾接受治療之無法切除、局部晚期或轉移性、分化良好的胰臟神經內分泌腫瘤(pNET)及胰臟外神經內分泌腫瘤(epNET)病人。",
       "dosage": "詳見仿單。",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027511號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027513號",
       "license_modified": "2025/09/25",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 12,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027511號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027513號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -5786,21 +5788,21 @@ window.TFDA_LABELS = {
     "rcc-cabozantinib-post-antiangiogenic": {
       "status": "matched",
       "drug": "Cabozantinib",
-      "permit": "衛部藥輸字第027511號",
-      "product_zh": "癌必定膜衣錠 20毫克",
-      "product_en": "CABOMETYX film-coated tablet 20mg",
+      "permit": "衛部藥輸字第027513號",
+      "product_zh": "癌必定膜衣錠 60毫克",
+      "product_en": "CABOMETYX film-coated tablet 60mg",
       "applicant": "法商益普生股份有限公司台灣分公司",
       "form": "膜衣錠",
       "indication": "1. 腎細胞癌：單一療法適用於：(1)未曾接受治療的中度/重度風險晚期腎細胞癌病人。(2)先前經抗血管新生療法治療 (anti-angiogenic therapy) 的晚期腎細胞癌病人。本品與nivolumab合併療法適用於未曾接受治療的晚期腎細胞癌病人。 2. 肝細胞癌：適用於曾接受sorafenib治療之肝細胞癌病人。 3. 分化型甲狀腺癌：適用於12歲以上曾接受VEGFR標靶治療後惡化、放射碘治療無效或不適用放射碘治療的局部晚期或轉移性分化型甲狀腺癌病人。 4. 神經內分泌腫瘤：適用於12歲以上曾接受治療之無法切除、局部晚期或轉移性、分化良好的胰臟神經內分泌腫瘤(pNET)及胰臟外神經內分泌腫瘤(epNET)病人。",
       "dosage": "詳見仿單。",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027511號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027513號",
       "license_modified": "2025/09/25",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 12,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027511號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部藥輸字第027513號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
@@ -6207,20 +6209,21 @@ window.TFDA_LABELS = {
         "70 mg/m2"
       ],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第025681號",
       "license_modified": "2025/10/21",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 10,
       "label_urls": [
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
-        "https://mcp.fda.gov.tw/insert/pdfcasefile/i_4131ccc0-6503-45f2-b60b-b5dd68b41706?c=2"
+        "https://mcp.fda.gov.tw/exportpdf/衛署藥輸字第025681號"
       ],
+      "dose_confidence": "high",
+      "dose_indication_specific": true,
       "dosage_excerpt": "6.5 膀胱癌[轉移性泌尿道移形上皮細胞癌(TCC of the urothelium)] \n建議劑量及給藥方式 \n以 28 天為一週期,每週期的第 1、8、15 天給予 Gemcitabine 1000 mg/m2,靜脈輸注 30 分鐘,每週期的第 1 天給予 Cisplatin \n70 mg/m2。定義此四週期為一治療療程。Cisplatin 的使用方法與水分補充,請參見其藥品仿單。 \n劑量調整 \n參見非小細胞肺癌及胰臟癌之劑量調整。",
       "dose_source": "TFDA 官方仿單 PDF",
       "dose_source_url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_5e5bb292-09e8-4fc3-953a-4d6f68403b03?c=2",
-      "dose_indication_specific": true,
-      "dose_confidence": "high",
-      "dose_match_basis": "cancer-specific dosage subsection"
+      "dose_match_basis": "cancer-specific dosage subsection",
+      "dose_reused_from_previous": true,
+      "dose_reuse_reason": "Current TFDA PDF extraction unavailable; reused last validated dose because permit, indication and official label modification date are unchanged."
     },
     "uc-pembro-1l": {
       "status": "matched",
@@ -6340,21 +6343,21 @@ window.TFDA_LABELS = {
     "uc-enfortumab": {
       "status": "matched",
       "drug": "Enfortumab vedotin",
-      "permit": "衛部菌疫輸字第001212號",
-      "product_zh": "備思復凍晶注射劑20毫克",
-      "product_en": "PADCEV powder for concentrate for solution for infusion 20 mg",
+      "permit": "衛部菌疫輸字第001213號",
+      "product_zh": "備思復凍晶注射劑30毫克",
+      "product_en": "PADCEV powder for concentrate for solution for infusion 30 mg",
       "applicant": "台灣安斯泰來製藥股份有限公司",
       "form": "凍晶注射劑",
       "indication": "１、單獨使用適用於治療患有局部晚期或轉移性泌尿道上皮癌（mUC）的成人病人： (１)先前接受過PD-1（programmed death receptor-1）或PDL1（programmed death-ligand 1）抑制劑和含鉑化學治療；或 (２)不適合接受含cisplatin 化學治療，且先前接受過一線以上治療。 ２、併用pembrolizumab適用於治療局部晚期或轉移性泌尿道上皮癌（mUC）的成人病人。 ３、與pembrolizumab併用，治療不適合接受含cisplatin化學治療的肌肉侵犯性膀胱癌(MIBC)成人病人，作為其根治性膀胱切除術(radical cystectomy)的前導性治療(neoadjuvant therapy)，並於術後繼續併用作為輔助治療(adjuvant therapy)。",
       "dosage": "請參閱仿單。",
       "dose_mentions": [],
       "frequency_mentions": [],
-      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部菌疫輸字第001212號",
+      "label_url": "https://mcp.fda.gov.tw/exportpdf/衛部菌疫輸字第001213號",
       "license_modified": "2026/05/08",
       "match_basis": "成分 + 癌種適應症",
       "candidate_count": 8,
       "label_urls": [
-        "https://mcp.fda.gov.tw/exportpdf/衛部菌疫輸字第001212號"
+        "https://mcp.fda.gov.tw/exportpdf/衛部菌疫輸字第001213號"
       ],
       "dose_confidence": "withheld",
       "dose_withheld_reason": "official insert PDF text unavailable or dosage section not machine-readable",
