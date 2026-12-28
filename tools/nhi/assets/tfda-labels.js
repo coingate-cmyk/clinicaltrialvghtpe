@@ -1,11 +1,11 @@
 window.TFDA_LABELS = {
   "meta": {
     "schema_version": "tfda-oncology-label-v1",
-    "fetched_at": "2026-12-21T10:50:30Z",
+    "fetched_at": "2026-12-28T11:15:10Z",
     "active_dataset": "https://data.gov.tw/dataset/9123",
     "insert_dataset": "https://data.gov.tw/dataset/9117",
     "active_row_count": 25999,
-    "insert_row_count": 29964,
+    "insert_row_count": 29969,
     "curated_indication_count": 300,
     "matched_indication_count": 266,
     "review_count": 5,
