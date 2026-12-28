@@ -1,7 +1,7 @@
 window.NHI_CANDIDATES = {
   "meta": {
-    "fetched_at": "2026-12-21T08:49:53Z",
-    "source_update": "",
+    "fetched_at": "2026-12-28T09:45:05Z",
+    "source_update": "115.12.23",
     "source_url": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
     "note": "Official-section candidates only; not yet clinically curated."
   },
@@ -44,7 +44,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.66",
-          "title": "Trifluridine /tipiracil( 如 Lonsurf)",
+          "title": "Trifluridine /tipiracil( 如 Lonsurf )",
           "official_only": true
         },
         {
@@ -125,7 +125,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.66",
-          "title": "Trifluridine /tipiracil( 如 Lonsurf)",
+          "title": "Trifluridine /tipiracil( 如 Lonsurf )",
           "official_only": true
         },
         {
@@ -158,7 +158,7 @@ window.NHI_CANDIDATES = {
       "candidates": [
         {
           "section_id": "9.34",
-          "title": "Sorafenib( 如 Nexavar)",
+          "title": "Sorafenib( 如 Nexavar )",
           "official_only": true
         },
         {
@@ -332,12 +332,12 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.59",
-          "title": "Ceritinib( 如 Zykadia)",
+          "title": "Ceritinib( 如 Zykadia )",
           "official_only": true
         },
         {
           "section_id": "9.60",
-          "title": "Alectinib( 如 Alecensa )",
+          "title": "Alectinib( 如 Alecensa)",
           "official_only": true
         },
         {
@@ -357,7 +357,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.82",
-          "title": "Brigatinib ( 如 Alunbrig)",
+          "title": "Brigatinib ( 如 Alunbrig )",
           "official_only": true
         },
         {
@@ -508,7 +508,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.85",
-          "title": "PARP 抑制劑 (如 olaparib 、niraparib 、talazoparib)",
+          "title": "PARP 抑制劑 (如 olaparib 、niraparib 、talazoparib )",
           "official_only": true
         },
         {
@@ -607,7 +607,7 @@ window.NHI_CANDIDATES = {
       "candidates": [
         {
           "section_id": "9.34",
-          "title": "Sorafenib( 如 Nexavar)",
+          "title": "Sorafenib( 如 Nexavar )",
           "official_only": true
         },
         {
@@ -673,7 +673,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.34",
-          "title": "Sorafenib( 如 Nexavar)",
+          "title": "Sorafenib( 如 Nexavar )",
           "official_only": true
         },
         {
@@ -774,7 +774,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.85",
-          "title": "PARP 抑制劑 (如 olaparib 、niraparib 、talazoparib)",
+          "title": "PARP 抑制劑 (如 olaparib 、niraparib 、talazoparib )",
           "official_only": true
         },
         {
@@ -839,7 +839,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.85",
-          "title": "PARP 抑制劑 (如 olaparib 、niraparib 、talazoparib)",
+          "title": "PARP 抑制劑 (如 olaparib 、niraparib 、talazoparib )",
           "official_only": true
         },
         {
@@ -1110,7 +1110,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.121",
-          "title": "Epcoritamab ( 如 Epkinly) ：(114 /8/1) 1. 適用於治療先前曾接受至少兩線全身治療之復發性或難治性瀰漫性大 B 細胞淋巴瘤 (DLBCL) 的成人病人，且須完全符合以下條件： (1) 具…",
+          "title": "Epcoritamab ( 如 Epkinly)",
           "official_only": true
         },
         {
@@ -1148,12 +1148,12 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.62",
-          "title": "Pomalidomide( 如 Pomalyst )",
+          "title": "Pomalidomide( 如 Pomalyst)",
           "official_only": true
         },
         {
           "section_id": "9.75",
-          "title": "Carfilzomib ( 如 Kyprolis )",
+          "title": "Carfilzomib ( 如 Kyprolis)",
           "official_only": true
         },
         {
@@ -1259,7 +1259,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.30",
-          "title": "Dasatinib( 如 Sprycel)",
+          "title": "Dasatinib( 如 Sprycel )",
           "official_only": true
         },
         {
@@ -1297,7 +1297,7 @@ window.NHI_CANDIDATES = {
         },
         {
           "section_id": "9.30",
-          "title": "Dasatinib( 如 Sprycel)",
+          "title": "Dasatinib( 如 Sprycel )",
           "official_only": true
         },
         {
